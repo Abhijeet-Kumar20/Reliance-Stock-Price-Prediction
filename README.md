@@ -112,6 +112,13 @@ These results indicate that the model was able to forecast stock prices with an 
 
 ---
 
+## Development Environment
+
+- Google Colaboratory
+- Python 3.x
+
+---
+
 ## Author
 
 **Abhijeet Kumar**
